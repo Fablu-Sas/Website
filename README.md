@@ -18,6 +18,6 @@ The site is pure HTML/CSS/JavaScript and requires no build step.
 Replace or review:
 - Legal notice details
 - Registered office/address if legally required on your public legal notice
-- Privacy policy
-- Any app-store links once Lotustome is published
+- Review the privacy policy and confirm jurisdiction-specific business details before launch
+- Any app-store links once Lotus Tome is published
 - Logo/brand assets once Fablu has an identity
